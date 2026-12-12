@@ -7,6 +7,8 @@
 # prefix and timestamp, then lands three escalating specifics: four
 # date formats unified into a fifth, data2 renamed dataFinal, and a
 # TODO left where the courage ran out.
+# Revision after running it: kept the line at 128 characters, tight
+# enough to quote, with no padding toward the 200 cap.
 
 import os
 
